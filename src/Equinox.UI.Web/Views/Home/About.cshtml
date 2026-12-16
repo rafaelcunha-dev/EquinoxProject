@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre</h1>
+
+<p class="lead">O Equinox Project é um projeto de referência em .NET que mostra como organizar uma aplicação web completa, do domínio até a interface.</p>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Clientes</h5>
+                <p class="card-text">Cadastro, edição e exclusão de clientes. Cada alteração fica registrada, e dá para consultar o histórico completo de um cliente.</p>
+                <a asp-area="" asp-controller="Customer" asp-action="Index" class="card-link">Ver a lista de clientes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">API</h5>
+                <p class="card-text">Os mesmos casos de uso expostos por uma Web API protegida por autenticação e documentada no Swagger.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Identity</h5>
+                <p class="card-text">Registro, login e permissões de quem usa o site, controlando quem pode criar, editar ou excluir clientes.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h2>Arquitetura</h2>
+<p>O código segue os conceitos de DDD, com o domínio separado em camadas. As operações usam CQRS com MediatR, as regras de validação ficam no FluentValidation, e os dados são persistidos com EF Core, com event sourcing para o histórico de alterações.</p>
